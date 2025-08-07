@@ -41,7 +41,7 @@ h1 {
   align-items: center;
   font-size: 24px;
   font-weight: bold;
-  background-color: #3498db;
+  background-color: #ff78cb;
   color: #fff;
   cursor: pointer;
   border-radius: 5px;
@@ -49,17 +49,17 @@ h1 {
 
 .card.flipped {
   background-color: #fff;
-  color: #3498db;
+  color: #ff78cb;
 }
 
 .card:hover {
-  background-color: #2980b9;
+  background-color: #e356ad;
   color: #fff;
 }
 
 .btn {
   width: 350px;
-  background-color: #3498db;
+  background-color: #ff78cb;
   color: #fff;
   font-weight: bold;
   padding: 10px;
@@ -70,5 +70,5 @@ h1 {
 }
 
 .btn:hover {
-  background-color: #2980b9;
+  background-color: #e356ad;
 }
