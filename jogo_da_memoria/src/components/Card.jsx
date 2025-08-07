@@ -1,7 +1,7 @@
 const Card = ({ card }) => {
     return (
         <div className={`card ${card.isFlipped ? "flipped" : ""}`}>
-            {card.value}
+            {card.isFlipped ? card.value : "?"}
         </div>
     )
 }
