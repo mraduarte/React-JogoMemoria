@@ -1,6 +1,8 @@
-const Card = () => {
+const Card = ({ card }) => {
     return (
-        <div>Card</div>
+        <div className={`card ${card.isFlipped ? "flipped" : ""}`}>
+            {card.value}
+        </div>
     )
 }
 

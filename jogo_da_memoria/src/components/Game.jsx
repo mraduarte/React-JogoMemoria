@@ -30,9 +30,13 @@ const Game = () => {
     const [flippedCards, setFlippedCards] = useState([])
     const [chances, setChances] = useState(6)
 
+    const result = cards.filter((card) => card.isFlipped).length
+
     return (
         <div className="game">
-            <Board />
+            <Board cards={cards} />
+            {chances === 0 ? (<p>Suas tentativas acabaram</p>) : result === cards.length ? (<h2>Você ganhou!</h2>) : (<p>Você possui {chances} tentativa(s)</p>)}
+        <button className="btn">Reiniciar o jogo</button>
         </div>
     )
 }
